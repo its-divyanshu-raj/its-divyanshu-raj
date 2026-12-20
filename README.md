@@ -29,4 +29,4 @@ I studied Computer Science and Engineering at KCC Institute of Technology and Ma
 
 A Python prototype that retrieves support notes for common factory IT questions, cites its sources, and abstains when it can’t find a match. It includes Gemini and OpenAI Responses API adapters, prompt export for ChatGPT, and a Codex workflow for running tests.
 
-**Verified:** 7/7 offline scenarios passed, including two out-of-scope questions. Provider adapters were tested with mocks; live model scores are not reported. The source repository is private.
+**Verified:** 7/7 offline scenarios passed, including two out-of-scope questions. Provider adapters were tested with mocks; live model scores are not reported. [View the project code and setup instructions on GitHub](https://github.com/its-divyanshu-raj/factory-helpdesk-ai-lab).
