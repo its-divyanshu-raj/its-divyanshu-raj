@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="title desc">
+<title id="title">Divyanshu Raj</title><desc id="desc">Computer science portfolio banner with a green terminal motif.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c7f5da" stroke-opacity=".12"/></pattern></defs>
+<rect width="900" height="250" rx="25" fill="#102b20"/><rect width="900" height="250" rx="25" fill="url(#grid)"/>
+<rect x="23" y="22" width="854" height="206" rx="18" fill="none" stroke="#4a795f" stroke-width="2"/>
+<g font-family="ui-monospace,monospace"><text x="53" y="71" font-size="22" letter-spacing="3" fill="#a9efc1">COMPUTER SCIENCE PORTFOLIO</text>
+<text x="49" y="155" font-size="77" font-weight="700" letter-spacing="-4" fill="#f4fff8">Divyanshu Raj</text>
+<text x="53" y="197" font-size="23" fill="#cfdfd6">Build. Test. Explain.</text></g>
+<path d="m735 103 25 23-25 23m39 0h38" fill="none" stroke="#a9efc1" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+</svg>
