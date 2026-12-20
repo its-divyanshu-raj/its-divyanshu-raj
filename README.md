@@ -21,7 +21,9 @@ I studied Computer Science and Engineering at KCC Institute of Technology and Ma
 | **Mobile and web** | Swift, SwiftUI, Dart, Flutter, HTML, CSS |
 | **CS fundamentals** | Data structures and algorithms, operating systems, databases, computer networks |
 | **Data and troubleshooting** | SQL queries and updates, Windows and IP troubleshooting fundamentals |
-| **Developer workflow** | GitHub, working with APIs, testing edge cases |
+| **AI-assisted development** | OpenAI Codex for coding, debugging, and iterating on projects |
+| **API integration** | Google APIs, API-key authentication |
+| **Developer workflow** | GitHub, testing edge cases |
 
 ## What I want to test next
 
